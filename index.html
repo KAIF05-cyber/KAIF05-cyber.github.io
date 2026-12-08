@@ -328,7 +328,7 @@
   <section id="about" data-bot="about">
     <div class="wrap">
       <h2 class="big rv">About<span class="dot2">.</span></h2>
-      <p class="lead rv">Final-year <b>B.Tech Computer Science</b> student at Parul University, graduating 2027, focused on Java backend development. I build REST APIs with <b>Spring Boot</b>, cache with <b>Redis</b> and store data in <b>MySQL</b> — and I have two working projects to show for it: a Redis cache &amp; session management system, and an AI code reviewer powered by the Gemini API. Based between Mumbai and Vadodara, and looking for Java backend fresher and internship roles.</p>
+      <p class="lead rv">Final-year <b>B.Tech Computer Science</b> student at Parul University, graduating 2027, focused on Java backend development. I build REST APIs with <b>Spring Boot</b>, cache with <b>Redis</b> and store data in <b>MySQL</b> — and I have two working projects to show for it: a Redis cache &amp; session management system, and OrderFlow, an order and inventory system. Based between Mumbai and Vadodara, and looking for Java backend fresher and internship roles.</p>
       <div class="stats" style="margin-top:60px">
         <div class="rv"><div class="big">8</div><div class="meta">REST endpoints in the Redis project — 3 auth + 5 product</div></div>
         <div class="rv"><div class="big">18</div><div class="meta">tests passing across auth, caching &amp; product flows</div></div>
@@ -356,17 +356,16 @@
           <a class="pill" href="https://github.com/KAIF05-cyber/redis-cache-session-management" target="_blank" rel="noopener">GitHub / README ↗</a>
         </article>
         <article class="card rv tilt">
-          <div class="meta">Jan 2026 — Present</div>
-          <h3>AI Code Reviewer</h3>
-          <div>Code review feedback, powered by AI</div>
-          <div class="tech"><span>Python</span><span>Flask</span><span>Google Gemini API</span></div>
+          <div class="meta">Dec 2026 — Present</div>
+          <h3>OrderFlow</h3>
+          <div>Order and Inventory System</div>
+          <div class="tech"><span>Java 17</span><span>Spring Boot 3</span><span>MySQL</span><span>Redis</span><span>Spring Data JPA</span><span>JWT</span></div>
           <ul>
-            <li>Takes code as input and returns structured review feedback.</li>
-            <li>Powered by the Google Gemini API, served by a Python + Flask backend.</li>
-            <li>Built to practise API integration and prompt design alongside my Java work.</li>
+            <li>Product catalog with 5 REST endpoints, cached in Redis using the cache-aside pattern — key <code>product:{id}</code>, 300-second TTL, cache invalidated on update and delete.</li>
+            <li>Order placement via <code>POST /api/orders</code> in a single <code>@Transactional</code> method, with stock check and decrement in the same transaction.</li>
+            <li>Insufficient stock returns 409 with a full rollback — no partial order and no overselling.</li>
           </ul>
-          <span class="tag-note">Currently building</span>
-          <span class="tag-note">GitHub link coming soon</span>
+          <a class="pill" href="https://github.com/KAIF05-cyber/ORDERFLOW" target="_blank" rel="noopener">GitHub / README ↗</a>
         </article>
       </div>
     </div>
